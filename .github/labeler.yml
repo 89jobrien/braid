@@ -1,0 +1,55 @@
+rust:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/**"]
+braid-bootstrap:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-bootstrap/**"]
+braid-cli:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-cli/**"]
+braid-components:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-components/**"]
+braid-context:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-context/**"]
+braid-engine:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-engine/**"]
+braid-hooks:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-hooks/**"]
+braid-mcp:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-mcp/**"]
+braid-model:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-model/**"]
+braid-observe:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-observe/**"]
+braid-ports:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-ports/**"]
+braid-providers:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-providers/**"]
+braid-redact:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-redact/**"]
+braid-tui:
+  - changed-files:
+      - any-glob-to-any-file: ["crates/braid-tui/**"]
+ci:
+  - changed-files:
+      - any-glob-to-any-file: [".github/workflows/**", ".github/actions/**"]
+docs:
+  - changed-files:
+      - any-glob-to-any-file: ["**/*.md"]
+deps:
+  - changed-files:
+      - any-glob-to-any-file:
+          ["Cargo.toml", "Cargo.lock", "crates/*/Cargo.toml"]
+tests:
+  - changed-files:
+      - any-glob-to-any-file: ["tests/**", "crates/*/tests/**"]
