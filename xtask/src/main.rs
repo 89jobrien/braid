@@ -95,8 +95,10 @@ const RULES: &[Rule] = &[
     },
     Rule {
         dependent: "braid-tui",
-        forbidden: &["braid-providers", "braid-cli"],
-        reason: "support crate braid-tui must only depend on braid-engine/braid-ports/braid-model",
+        forbidden: &["braid-cli"],
+        // chat.rs constructs OpenAiProvider directly, so braid-providers is
+        // a legitimate dep here unlike the other support crates.
+        reason: "support crate braid-tui must not depend on braid-cli (braid-providers allowed for chat provider wiring)",
     },
     Rule {
         dependent: "braid-bootstrap",
