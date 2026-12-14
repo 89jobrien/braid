@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "algorithm": "sha256-normalized-core-contract-v1",
+  "surfaces": [
+    {
+      "name": "braid-context/types",
+      "path": "crates/braid-context/src/types.rs",
+      "hash": "6a0ff50c8b1a26a7c93283aaf714ecf35a6413ee527dbfefb2e67bf670ee1c3a"
+    }
+  ]
+}

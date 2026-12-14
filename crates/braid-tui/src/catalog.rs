@@ -71,7 +71,7 @@ impl Catalog {
                     entries.push(CatalogEntry {
                         kind: EntryKind::Component,
                         name: c.name.clone(),
-                        description: c.description.clone(),
+                        description: c.description,
                     });
                 }
             }

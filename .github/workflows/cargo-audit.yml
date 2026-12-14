@@ -14,4 +14,5 @@ jobs:
     permissions:
       contents: read
       issues: write
+      checks: write
     uses: 89jobrien/.github/.github/workflows/cargo-audit.yml@main
